@@ -1,0 +1,150 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "MT MediMorph",
+      "theme": "Nourishing Vitality",
+      "core_values": ["Warmth", "Clarity", "Vitality", "Safety"],
+      "visual_metaphor": "A sunny kitchen table - inviting, organized, and nourishing."
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Inter, sans-serif",
+        "accent": "Playfair Display, serif"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h2": "text-3xl md:text-4xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold",
+        "body_lg": "text-lg md:text-xl leading-relaxed",
+        "body_base": "text-base md:text-lg leading-relaxed",
+        "caption": "text-sm font-medium tracking-wide uppercase"
+      },
+      "weights": {
+        "regular": "400",
+        "medium": "500",
+        "bold": "700",
+        "black": "900"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#FF6B4A",
+          "foreground": "#FFFFFF",
+          "hover": "#E65A3C",
+          "description": "Vibrant Coral - Appetizing, energetic, warm. Use for primary CTAs and key highlights."
+        },
+        "secondary": {
+          "DEFAULT": "#4A7C59",
+          "foreground": "#FFFFFF",
+          "hover": "#3D6649",
+          "description": "Sage Green - Health, balance, nature. Use for success states, health metrics, and secondary actions."
+        },
+        "background": {
+          "DEFAULT": "#F9F7F2",
+          "paper": "#FFFFFF",
+          "subtle": "#F0EFE9",
+          "description": "Warm Sand - Softer than pure white, reduces eye strain."
+        },
+        "text": {
+          "primary": "#1A1A1A",
+          "secondary": "#4A4A4A",
+          "muted": "#717171",
+          "description": "Deep Charcoal - High contrast for readability."
+        },
+        "accent": {
+          "yellow": "#FFC107",
+          "blue": "#4A90E2",
+          "red": "#D32F2F"
+        }
+      },
+      "gradients": {
+        "warm_glow": "bg-gradient-to-br from-[#FF6B4A] to-[#FF8E75]",
+        "fresh_green": "bg-gradient-to-br from-[#4A7C59] to-[#6B9E7A]",
+        "soft_surface": "bg-gradient-to-b from-white to-[#F9F7F2]"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-4 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "element_gap": "gap-4 md:gap-6",
+      "border_radius": {
+        "sm": "rounded-lg",
+        "md": "rounded-xl",
+        "lg": "rounded-2xl",
+        "full": "rounded-full"
+      }
+    },
+    "shadows": {
+      "soft": "shadow-[0_4px_20px_-2px_rgba(0,0,0,0.05)]",
+      "card": "shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-shadow duration-300",
+      "floating": "shadow-[0_20px_50px_rgba(0,0,0,0.1)]"
+    },
+    "layout": {
+      "grid_system": {
+        "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+        "cards": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      },
+      "containers": {
+        "main": "max-w-7xl mx-auto w-full",
+        "narrow": "max-w-3xl mx-auto w-full"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#FF6B4A] text-white hover:bg-[#E65A3C] rounded-full px-8 py-3 font-bold shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5 active:translate-y-0",
+      "secondary": "bg-[#4A7C59] text-white hover:bg-[#3D6649] rounded-full px-6 py-2 font-semibold shadow-md hover:shadow-lg transition-all",
+      "outline": "border-2 border-[#FF6B4A] text-[#FF6B4A] hover:bg-[#FF6B4A] hover:text-white rounded-full px-6 py-2 font-bold transition-colors",
+      "ghost": "text-[#4A4A4A] hover:bg-[#F0EFE9] hover:text-[#1A1A1A] rounded-lg px-4 py-2 font-medium transition-colors"
+    },
+    "cards": {
+      "base": "bg-white rounded-2xl border border-[#E5E5E5] p-6 shadow-[0_8px_30px_rgba(0,0,0,0.04)]",
+      "interactive": "bg-white rounded-2xl border border-[#E5E5E5] p-6 shadow-[0_8px_30px_rgba(0,0,0,0.04)] hover:border-[#FF6B4A]/30 hover:shadow-[0_8px_30px_rgba(255,107,74,0.1)] transition-all cursor-pointer",
+      "highlight": "bg-[#F9F7F2] rounded-2xl border border-[#E5E5E5] p-6"
+    },
+    "inputs": {
+      "base": "bg-white border-2 border-[#E5E5E5] rounded-xl px-4 py-3 text-lg focus:border-[#FF6B4A] focus:ring-4 focus:ring-[#FF6B4A]/10 outline-none transition-all placeholder:text-gray-400",
+      "label": "block text-sm font-bold text-[#4A4A4A] mb-2 uppercase tracking-wide"
+    },
+    "navigation": {
+      "sidebar": "bg-white border-r border-[#E5E5E5] h-screen w-64 fixed left-0 top-0 p-6 flex flex-col",
+      "mobile_bottom": "bg-white border-t border-[#E5E5E5] fixed bottom-0 left-0 right-0 h-20 flex items-center justify-around px-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-50"
+    }
+  },
+  "assets": {
+    "images": {
+      "food_hero": "https://images.unsplash.com/photo-1766146431872-a4472ccd3889?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxoZWFsdGh5JTIwZGVsaWNpb3VzJTIwbWVhbCUyMHBsYXRlfGVufDB8fHx8MTc3MTQyOTYxMnww&ixlib=rb-4.1.0&q=85",
+      "food_snack": "https://images.unsplash.com/photo-1739963092284-e67755252bf7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwZGVsaWNpb3VzJTIwbWVhbCUyMHBsYXRlfGVufDB8fHx8MTc3MTQyOTYxMnww&ixlib=rb-4.1.0&q=85",
+      "elderly_man": "https://images.unsplash.com/photo-1626668011687-8a114cf5a34c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwxfHxlbGRlcmx5JTIwcGVyc29uJTIwc21pbGluZyUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MTQyOTYxN3ww&ixlib=rb-4.1.0&q=85",
+      "elderly_woman": "https://images.unsplash.com/photo-1758686254563-5c5ab338c8b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1OTV8MHwxfHNlYXJjaHwyfHxlbGRlcmx5JTIwcGVyc29uJTIwc21pbGluZyUyMHBvcnRyYWl0fGVufDB8fHx8MTc3MTQyOTYxN3ww&ixlib=rb-4.1.0&q=85"
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 2px, rounded caps"
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure all text meets WCAG AA (4.5:1). Use Dark Charcoal (#1A1A1A) on light backgrounds.",
+    "touch_targets": "Minimum 48x48px for all interactive elements.",
+    "focus_states": "Visible focus rings (ring-4 ring-offset-2) for keyboard navigation.",
+    "text_scaling": "Support 200% text zoom without breaking layout."
+  },
+  "instructions_to_main_agent": {
+    "general": "You are building a 'Warm & Professional' healthcare app. Avoid sterile clinical looks. Use the 'Warm Sand' background to soften the UI. Use 'Vibrant Coral' sparingly for high-impact actions.",
+    "layout_strategy": "Use the 'Bento Grid' for dashboards. Mix large summary cards (col-span-2) with smaller metric cards. Ensure generous padding inside cards (p-6 or p-8).",
+    "components": "Use Shadcn UI components but HEAVILY customize them with the classes defined in 'components' section. Override default radii to 'rounded-xl' or 'rounded-2xl'.",
+    "charts": "Use Recharts. Style them with the palette colors (Coral, Sage, Yellow). Avoid default library colors.",
+    "motion": "Add subtle entrance animations (fade-in-up) to dashboard cards. Use 'hover:scale-[1.02]' for interactive cards.",
+    "testing": "Add 'data-testid' to all buttons, inputs, and cards."
+  },
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for overlays.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Subtle grain textures or noise overlays are encouraged for the background."
+  ]
+}
